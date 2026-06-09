@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "567284276689",
+    "project_id": "antiscamsystem",
+    "storage_bucket": "antiscamsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567284276689:android:e80f7e54fca7e930b2d4f0",
+        "android_client_info": {
+          "package_name": "com.plmun.anti_scam_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "567284276689-fghmjh0rbnolj69gfniqjqialhhcveqr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.plmun.anti_scam_app",
+            "certificate_hash": "c62dc6b7d50be68903aca69772585606d0488cb4"
+          }
+        },
+        {
+          "client_id": "567284276689-arvgs9d1k0qfkmd30i108a5f32ak90do.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt9PCShx9Wz2H6-8uCzlHVlcWMSKM9SYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "567284276689-arvgs9d1k0qfkmd30i108a5f32ak90do.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
